@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-black text-white font-sans antialiased;
+  }
+}
+
+/* Strict monochrome React Flow overrides */
+.react-flow__controls button {
+  background-color: #09090b !important;
+  color: #ffffff !important;
+  border-color: #27272a !important;
+}
+
+.react-flow__controls button:hover {
+  background-color: #27272a !important;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
